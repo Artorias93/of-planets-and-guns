@@ -18,3 +18,4 @@
 *.udk filter=lfs diff=lfs merge=lfs -text lockable
 *.bank filter=lfs diff=lfs merge=lfs -text lockable
 *.zip filter=lfs diff=lfs merge=lfs -text lockable
+*.xz filter=lfs diff=lfs merge=lfs -text
